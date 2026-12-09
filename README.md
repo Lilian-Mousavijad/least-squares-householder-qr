@@ -95,14 +95,13 @@ The implementation also includes input validation, avoids modifying the original
 After calculating the solution, the implementation evaluates the residual vector:
 
 $$
-r=Ax-b
+r = Ax - b
 $$
 
 It then calculates its Euclidean norm:
 
 $$
-|r|*2=*
-*\sqrt{\sum*{i=1}^{m}(Ax-b)\_i^2}
+\|r\|_2 = \sqrt{\sum_{i=1}^{m} (Ax-b)_i^2}
 $$
 
 The residual norm provides a measure of how closely the calculated solution satisfies the original system. A smaller value indicates a smaller residual.
